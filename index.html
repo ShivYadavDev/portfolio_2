@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>My Personal Portfolio</title>
+
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <h2 class="logo">MyPortfolio</h2>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn"
+                    onclick="toggleMenu()">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h3>Hello, I'm</h3>
+            <h1>Shiv Yadav</h1>
+
+            <h2>Frontend Developer</h2>
+
+            <p>
+                I am an IT student passionate about
+                web development and programming.
+                I love creating modern websites.
+            </p>
+
+            <a href="#contact" class="btn">
+                Contact Me
+            </a>
+
+            <a href="#projects" class="btn secondary">
+                My Projects
+            </a>
+        </div>
+
+        <div class="hero-image">
+            <img src="images/profile.jpg"
+                 alt="My Profile">
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <h2 class="section-title">About Me</h2>
+
+        <div class="about-content">
+            <p>
+                Hello! My name is Shiv Yadav.
+                I am a Bachelor of Information Technology
+                student.
+
+                I have knowledge of HTML, CSS, JavaScript,
+                React, PHP and MySQL.
+
+                My goal is to become a professional
+                IT Engineer and Software Developer.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2 class="section-title">My Skills</h2>
+
+        <div class="skills-container">
+
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">React.js</div>
+            <div class="skill-card">PHP</div>
+            <div class="skill-card">MySQL</div>
+            <div class="skill-card">Git</div>
+            <div class="skill-card">GitHub</div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">My Projects</h2>
+
+        <div class="projects-container">
+
+            <div class="project-card">
+                <h3>Portfolio Website</h3>
+                <p>
+                    A personal portfolio website
+                    created using HTML, CSS and JavaScript.
+                </p>
+                <span>HTML | CSS | JavaScript</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Online Shopping System</h3>
+                <p>
+                    An online shopping system with
+                    product management and user features.
+                </p>
+                <span>PHP | MySQL | HTML | CSS</span>
+            </div>
+
+            <div class="project-card">
+                <h3>Waste Management System</h3>
+                <p>
+                    A smart waste management project
+                    using modern web technologies.
+                </p>
+                <span>JavaScript | AI | Database</span>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2 class="section-title">Contact Me</h2>
+
+        <div class="contact-container">
+
+            <p>Email: shiv@example.com</p>
+            <p>Location: Janakpur, Nepal</p>
+
+            <form id="contactForm">
+
+                <input type="text"
+                       id="name"
+                       placeholder="Your Name"
+                       required>
+
+                <input type="email"
+                       id="email"
+                       placeholder="Your Email"
+                       required>
+
+                <textarea id="message"
+                          placeholder="Your Message"
+                          required></textarea>
+
+                <button type="submit" class="btn">
+                    Send Message
+                </button>
+
+            </form>
+
+            <p id="formMessage"></p>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>
+            © 2026 Shiv Yadav.
+            All Rights Reserved.
+        </p>
+    </footer>
+
+    <script src="index.js"></script>
+
+</body>
+</html>
